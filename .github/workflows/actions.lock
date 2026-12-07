@@ -13,7 +13,7 @@ workflows:
         - 'ruby/setup-ruby@v1.343.0'
     '.github/workflows/podspec.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.347.0'
     '.github/workflows/swiftlint.yml':
         - 'actions/checkout@v7.0.1'
         - 'norio-nomura/action-swiftlint@3.2.1'
@@ -38,8 +38,8 @@ dependencies:
         commit: 'sha1-be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18'
         owner_id: 210414
         repo_id: 231208785
-    'ruby/setup-ruby@v1.345.0':
-        ref: 'v1.345.0'
-        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
+    'ruby/setup-ruby@v1.347.0':
+        ref: 'v1.347.0'
+        commit: 'sha1-dded702b094698505298fa97dd589e6cd7f0db38'
         owner_id: 210414
         repo_id: 231208785
