@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/actionlint.yml':
         - 'actions/checkout@v7.0.1'
-        - 'reviewdog/action-actionlint@v1.85.0'
+        - 'reviewdog/action-actionlint@v1.85.2'
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/pod_trunk.yml':
@@ -28,9 +28,9 @@ dependencies:
         commit: 'sha1-9f4dcd7fd46b4e75d7935cf2f4df406d5cae3684'
         owner_id: 33430
         repo_id: 162965968
-    'reviewdog/action-actionlint@v1.85.0':
-        ref: 'v1.85.0'
-        commit: 'sha1-21b0d2b49e827194ccb5d015624c00b5a84c093b'
+    'reviewdog/action-actionlint@v1.85.2':
+        ref: 'v1.85.2'
+        commit: 'sha1-baca625080939c679f32b67cc19d618524b0adc2'
         owner_id: 48765237
         repo_id: 385059686
     'ruby/setup-ruby@v1.343.0':
